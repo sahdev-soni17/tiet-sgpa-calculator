@@ -1,1 +1,0 @@
-# tiet-sgpa-calculator
